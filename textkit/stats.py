@@ -9,6 +9,8 @@ def word_count(text: str) -> int:
 def average_word_length(text: str) -> float:
     """Average number of letters per word, rounded to 2 decimals."""
     words = text.split()
+    if not words:
+        return 0.0
     total = sum(len(w.strip(".,!?;:")) for w in words)
     return round(total / len(words), 2)
 
