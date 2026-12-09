@@ -7,7 +7,7 @@ def format_duration(seconds: int) -> str:
         unit, value = "second", seconds
     elif seconds < 3600:
         unit, value = "minute", seconds // 60
-    elif seconds > 3600:
+    elif seconds >= 3600:
         unit, value = "hour", seconds // 3600
     else:
         unit, value = "minute", seconds // 60
